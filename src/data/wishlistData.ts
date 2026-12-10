@@ -75,7 +75,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Japanese Vitamin B12 eye drops to soothe tired eyes and relieve everyday screen-time eye strain.',
     category: 'Beauty & Self-Care',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/sancoba_c278d55b.JPG`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/sancoba_c278d55b.JPG`,
     imageFit: 'contain',
     suggestedPhotoName: 'sancoba.JPG',
     availabilityStatus: 'available-online',
@@ -89,7 +89,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Classic white ribbed crew socks finished with the signature embroidered New Era flag — Size 24–26 cm.',
     category: 'Fashion & Accessories',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/new_era_socks_87233721.JPG`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/new_era_socks_87233721.JPG`,
     imageFit: 'contain',
     suggestedPhotoName: 'new era socks.JPG',
     availabilityStatus: 'in-store-only',
@@ -103,7 +103,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Tailored stretch technical trousers in Dark Khaki for clean, comfortable everyday wear — Size Medium.',
     category: 'Fashion & Accessories',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/zara_f50dced3.jpg`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/zara_f50dced3.jpg`,
     availabilityStatus: 'specific-store',
     productUrl:
       'https://www.zara.com/ph/en/comfort-technical-trousers-p04391440.html?v1=605254379',
@@ -116,7 +116,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Lightweight, breathable black performance trucker cap with a structured crown and tonal front emblem.',
     category: 'Fashion & Accessories',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/alo_5f1d8909.jpg`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/alo_5f1d8909.jpg`,
     imageFit: 'contain',
     imageBg: '#E6E6E6',
     availabilityStatus: 'specific-store',
@@ -130,7 +130,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Ultra Dry moisture-wicking stretch jersey tee with built-in UV protection — Size 5.',
     category: 'Fashion & Accessories',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/Capture_c9dc4c24.JPG`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/Capture_c9dc4c24.JPG`,
     imageFit: 'contain',
     suggestedPhotoName: 'Capture.JPG',
     availabilityStatus: 'available-online',
@@ -144,7 +144,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Physical PlayStation 5 edition of Grand Theft Auto VI (Asian / R3) — the ultimate holiday gaming pick.',
     category: 'Tech & Gadgets',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/gta_vi_ps5.jpg`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/gta_vi_ps5.jpg`,
     imageFit: 'contain',
     customArt: 'gta-vi',
     suggestedPhotoName: 'gta.JPG',
@@ -159,7 +159,7 @@ export const WISHLIST_ITEMS: WishlistItem[] = [
     description:
       'Crisp, modern woody-aromatic signature scent featuring fresh apple, sage, and warm tonka bean notes.',
     category: 'Beauty & Self-Care',
-   image: `${import.meta.env.BASE_URL}assets/aistudio/ysl_89379df0.JPG`,,
+   image: `${import.meta.env.BASE_URL}assets/aistudio/ysl_89379df0.JPG`,
     imageFit: 'contain',
     suggestedPhotoName: 'ysl.JPG',
     availabilityStatus: 'in-store-only',
