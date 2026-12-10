@@ -4,9 +4,9 @@ import fs from 'fs';
 import path from 'path';
 import {defineConfig} from 'vite';
 
-export default defineConfig(() => { 
-  base: '/christmas-wishlist/',
+export default defineConfig(() => {
   return {
+    base: '/christmas-wishlist/',
     plugins: [
       react(),
       tailwindcss(),
