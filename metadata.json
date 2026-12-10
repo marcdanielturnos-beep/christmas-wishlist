@@ -1,0 +1,6 @@
+{
+  "name": "Daniel's Wishlist 2026",
+  "description": "A cozy, editorial personal Christmas wishlist and Kris Kringle gift guide for Daniel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

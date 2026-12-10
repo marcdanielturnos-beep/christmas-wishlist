@@ -1,0 +1,185 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #F5EBDD;
+  --color-paper: #FAF4EB;
+  --color-card: #FFFDF9;
+  --color-studio: #F3EDE2;
+  --color-sage: #78866B;
+  --color-sage-deep: #515E46;
+  --color-burgundy: #783F43;
+  --color-burgundy-dark: #5E2F33;
+  --color-gold: #D8B77A;
+  --color-brown: #4E3925;
+  --color-muted: #765F49;
+
+  --font-serif: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cream);
+    color: var(--color-brown);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-cream);
+    background-image:
+      radial-gradient(circle at 12% 8%, rgba(216, 183, 122, 0.2), transparent 42%),
+      radial-gradient(circle at 88% 24%, rgba(120, 134, 107, 0.12), transparent 40%),
+      radial-gradient(circle at 50% 90%, rgba(120, 63, 67, 0.06), transparent 45%);
+    overflow-x: hidden;
+  }
+}
+
+/* Dr. Doom subtle waving & breathing animations (compositor-only properties) */
+@keyframes doom-bob {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes doom-wave {
+  0%, 100% {
+    transform: rotate(0deg);
+  }
+  22% {
+    transform: rotate(18deg);
+  }
+  48% {
+    transform: rotate(-7deg);
+  }
+  74% {
+    transform: rotate(15deg);
+  }
+}
+
+@keyframes doom-sparkle {
+  0%, 100% {
+    opacity: 0.4;
+    transform: scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.08);
+  }
+}
+
+.animate-doom-bob {
+  animation: doom-bob 3.6s cubic-bezier(0.37, 0, 0.63, 1) infinite;
+}
+
+.animate-doom-wave {
+  transform-origin: 100px 72px;
+  animation: doom-wave 1.8s ease-in-out infinite;
+}
+
+.animate-doom-sparkle {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: doom-sparkle 2.8s ease-in-out infinite;
+}
+
+/* Cute Daniel Eagle Dance animations (compositor-only properties) */
+@keyframes eagle-body {
+  0%, 100% {
+    transform: translateY(0px) rotate(-2deg);
+  }
+  25% {
+    transform: translateY(-5px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(0px) rotate(2deg);
+  }
+  75% {
+    transform: translateY(-5px) rotate(0deg);
+  }
+}
+
+@keyframes eagle-wing-left {
+  0%, 100% {
+    transform: rotate(22deg);
+  }
+  50% {
+    transform: rotate(-28deg);
+  }
+}
+
+@keyframes eagle-wing-right {
+  0%, 100% {
+    transform: rotate(-22deg);
+  }
+  50% {
+    transform: rotate(28deg);
+  }
+}
+
+@keyframes eagle-head {
+  0%, 100% {
+    transform: rotate(-4deg);
+  }
+  50% {
+    transform: rotate(4deg);
+  }
+}
+
+@keyframes eagle-note {
+  0%, 100% {
+    opacity: 0.45;
+    transform: translateY(2px) scale(0.92);
+  }
+  50% {
+    opacity: 1;
+    transform: translateY(-5px) scale(1.06);
+  }
+}
+
+.animate-eagle-body {
+  transform-origin: 90px 136px;
+  animation: eagle-body 1.4s ease-in-out infinite;
+}
+
+.animate-eagle-wing-left {
+  transform-origin: 66px 76px;
+  animation: eagle-wing-left 0.7s ease-in-out infinite;
+}
+
+.animate-eagle-wing-right {
+  transform-origin: 114px 76px;
+  animation: eagle-wing-right 0.7s ease-in-out infinite;
+}
+
+.animate-eagle-head {
+  transform-origin: 90px 64px;
+  animation: eagle-head 1.4s ease-in-out infinite;
+}
+
+.animate-eagle-note {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: eagle-note 1.6s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-doom-bob,
+  .animate-doom-wave,
+  .animate-doom-sparkle,
+  .animate-eagle-body,
+  .animate-eagle-wing-left,
+  .animate-eagle-wing-right,
+  .animate-eagle-head,
+  .animate-eagle-note {
+    animation: none;
+  }
+}
